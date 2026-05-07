@@ -1,0 +1,230 @@
+/* Enhanced Dark Theme with Black & Orange */
+body {
+    background: linear-gradient(135deg, #000000, #1a1a1a);
+    color: #ffffff;
+    font-family: 'Arial', sans-serif;
+    overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+/* Navbar */
+.navbar {
+    background: #000 !important; /* Pure black */
+    border-bottom: 2px solid #FF6B35; /* Orange border */
+}
+
+.text-orange {
+    color: #FFA500 !important; /* Orange text */
+}
+
+.hover-orange:hover {
+    color: #FF6B35 !important; /* Hover orange */
+    transition: color 0.3s ease;
+}
+
+.border-orange {
+    border: 1px solid #FF6B35 !important; /* Orange border for elements */
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #000, #FF6B35);
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('assets/images/banner.jpg') no-repeat center center;
+    background-size: cover;
+    opacity: 0.3;
+    z-index: -1;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 2px 2px 10px rgba(255,107,53,0.5); }
+    to { text-shadow: 2px 2px 20px rgba(255,107,53,1); }
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin: 20px 0;
+}
+
+/* Enhanced Cards */
+.card {
+    background: linear-gradient(145deg, #222, #333);
+    border: 2px solid #FF6B35;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(255, 107, 53, 0.3);
+    transition: all 0.4s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-15px) rotate(2deg);
+    box-shadow: 0 20px 40px rgba(255, 107, 53, 0.6);
+    border-color: #FFA500;
+}
+
+.card-img-top {
+    transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.1);
+}
+
+/* Buttons with Glow */
+.btn-primary, .btn-success {
+    background: linear-gradient(45deg, #FF6B35, #FFA500);
+    border: none;
+    border-radius: 30px;
+    padding: 12px 30px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(255,107,53,0.3);
+}
+
+.btn-primary:hover, .btn-success:hover {
+    background: linear-gradient(45deg, #FFA500, #FF4500);
+    transform: scale(1.1) translateY(-5px);
+    box-shadow: 0 10px 25px rgba(255,107,53,0.6);
+}
+
+/* Forms */
+.form-control {
+    background: #333;
+    border: 1px solid #FF6B35;
+    color: #fff;
+    border-radius: 10px;
+}
+
+.form-control:focus {
+    border-color: #FFA500;
+    box-shadow: 0 0 10px rgba(255, 107, 53, 0.5);
+}
+
+.alert {
+    border-radius: 10px;
+    border: 1px solid #FF6B35;
+}
+
+/* Tables */
+.table {
+    background: #222;
+    color: #fff;
+    border-radius: 10px;
+}
+
+.table th, .table td {
+    border-color: #FF6B35;
+}
+
+/* Carousel */
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Carousel Captions Styling (Index.php Slider Text) */
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.7); /* Semi-transparent background for readability */
+    border-radius: 10px;
+    padding: 20px;
+    bottom: 20px;
+    left: 10%;
+    right: 10%;
+    text-align: center;
+}
+
+.carousel-caption h5 {
+    font-size: 2.5rem; /* Larger size */
+    font-weight: bold;
+    color: #FFA500; /* Orange color */
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.8); /* Shadow for visibility */
+    margin-bottom: 10px;
+}
+
+.carousel-caption p {
+    font-size: 1.5rem; /* Larger size */
+    color: #ffffff;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8); /* Shadow */
+}
+
+/* Headings Styling (Sab Pages Pe, Jaise Movie Details, etc.) */
+h1, h2, h3, h4, h5, h6 {
+    color: #FFA500; /* Orange color */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); /* Shadow */
+    font-weight: bold;
+    transition: all 0.3s ease; /* For hover */
+}
+
+h1:hover, h2:hover, h3:hover, h4:hover, h5:hover, h6:hover {
+    transform: scale(1.05); /* Slight scale on hover */
+    color: #FF6B35; /* Darker orange on hover */
+    text-shadow: 3px 3px 8px rgba(255, 107, 53, 0.7); /* Enhanced shadow */
+}
+
+h1 { font-size: 3rem; } /* Larger for main headings */
+h2 { font-size: 2.5rem; }
+h3 { font-size: 2rem; }
+
+/* Why Choose Us Section */
+.features {
+    padding: 50px 0;
+    background: #111;
+}
+
+.feature-icon {
+    font-size: 3rem;
+    color: #FF6B35;
+    margin-bottom: 20px;
+}
+
+/* List Group for Admin */
+.list-group-item {
+    background: #222 !important;
+    border: 1px solid #FF6B35 !important;
+    color: #fff !important;
+}
+
+.list-group-item a {
+    color: #FFA500 !important;
+    text-decoration: none;
+}
+
+.list-group-item a:hover {
+    color: #FF6B35 !important;
+}
+
+/* Animations */
+.animate__bounceIn, .animate__zoomIn, .animate__fadeInUp, .animate__fadeIn {
+    animation-duration: 1.5s;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2rem; }
+    .card { margin-bottom: 20px; }
+    .carousel-caption h5 { font-size: 2rem; } /* Smaller on mobile */
+    .carousel-caption p { font-size: 1.2rem; }
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 2rem; }
+    h3 { font-size: 1.8rem; }
+}
